@@ -1,0 +1,4 @@
+
+
+how to work database :
+Front End (React)  ⇄  Back End (Python / FastAPI)  ⇄  Database (PostgreSQL / MySQL)
