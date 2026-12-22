@@ -12,4 +12,11 @@ Front End (React)  ⇄  Back End (Python / FastAPI)  ⇄  Database (PostgreSQL /
 3.Update
 4.DELETE
 
+
+why database is important?
+1.Efficiency
+2.Persistence
+3.Performance ও Scalability
+4.security
+
 }
