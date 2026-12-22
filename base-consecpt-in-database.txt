@@ -1,4 +1,10 @@
 
 
-how to work database :
+{how to work database :
 Front End (React)  ⇄  Back End (Python / FastAPI)  ⇄  Database (PostgreSQL / MySQL)
+1. Insert
+2. SELECT
+3.Update
+4.DELETE
+
+}
