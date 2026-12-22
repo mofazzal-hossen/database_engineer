@@ -1,6 +1,11 @@
 
 
-{how to work database :
+{
+
+    type of database: Relational Databases (SQL) MySQL, MariaDB, PostgreSQL, MSSQL
+    NoSQL	Flexible / Non-relational models	MongoDB
+    
+how to work database :
 Front End (React)  ⇄  Back End (Python / FastAPI)  ⇄  Database (PostgreSQL / MySQL)
 1. Insert
 2. SELECT
