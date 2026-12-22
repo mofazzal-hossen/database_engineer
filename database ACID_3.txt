@@ -1,0 +1,9 @@
+
+
+short cut explain: ACID main: 
+-Atomicity, 
+-Consistency, 
+-Isolation, এবং 
+-Durability।
+
+
