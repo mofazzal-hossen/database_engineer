@@ -7,3 +7,5 @@ short cut explain: ACID main:
 -Durability।
 
 
+
+designs, builds, optimizes, and maintains database systems so applications can store and retrieve data reliably and quickly
