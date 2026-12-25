@@ -25,3 +25,10 @@
 • ACID & isolation: Atomicity, consistency, isolation levels, and anomaly trade-offs.
 • Concurrency control: Optimistic vs. pessimistic locking, deadlock prevention, MVCC/timestamp ordering, and connection pooling.
 • Durability & recovery: Write-ahead/log-based recovery, backups, point-in-time restore, and idempotent writes.
+
+
+
+4. Non-Relational & Specialized Storage
+
+• NoSQL families: Document stores (e.g., MongoDB), key-value/caching layers (e.g., Redis), wide-column (e.g., Cassandra), and graph databases (e.g., Neo4j).
+• Modern workloads: Vector storage/retrieval for AI applications, time-series patterns, and search indexing
