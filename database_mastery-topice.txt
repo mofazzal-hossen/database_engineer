@@ -32,3 +32,12 @@
 
 • NoSQL families: Document stores (e.g., MongoDB), key-value/caching layers (e.g., Redis), wide-column (e.g., Cassandra), and graph databases (e.g., Neo4j).
 • Modern workloads: Vector storage/retrieval for AI applications, time-series patterns, and search indexing
+
+
+
+
+5. Distributed Systems & Scaling
+
+• Replication: Primary-replica topologies, read scaling, failover, and replication lag.
+• Partitioning & sharding: Shard-key selection, consistent hashing, resharding, and handling hot partitions/skew.
+• Consistency trade-offs: CAP theorem, PACELC intuition, quorum reads/writes, and eventual consistency.
