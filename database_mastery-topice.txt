@@ -7,3 +7,12 @@
 • Schema & relationships: One-to-one, one-to-many, many-to-many modeling, plus normalization (1NF–4NF) vs. strategic denormalization.
 • Dimensional & analytical modeling: Fact/dimension tables, star/snowflake schemas, slowly changing dimensions (SCDs), and grain definitions.
 • Migrations: Versioned schema changes, backward-compatible rollouts, and zero-downtime alters.
+
+
+
+
+2. SQL & Query Execution
+
+• Core & advanced SQL: Joins, CTEs, subqueries, window functions, materialized views, and eliminating N+1 query patterns.
+• Storage & indexing: File organization, B/B+ trees, clustered vs. non-clustered indexes, bitmap/inverted indexes, and partitioning.
+• Query tuning: Reading execution plans, cardinality/selectivity, and reducing I/O bottlenecks.
