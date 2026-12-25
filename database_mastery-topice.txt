@@ -1,0 +1,9 @@
+
+
+
+
+1. Relational Foundations & Data Modeling
+
+• Schema & relationships: One-to-one, one-to-many, many-to-many modeling, plus normalization (1NF–4NF) vs. strategic denormalization.
+• Dimensional & analytical modeling: Fact/dimension tables, star/snowflake schemas, slowly changing dimensions (SCDs), and grain definitions.
+• Migrations: Versioned schema changes, backward-compatible rollouts, and zero-downtime alters.
